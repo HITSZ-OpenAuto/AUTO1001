@@ -2,9 +2,19 @@
 <!-- TOML-META: repo_type="normal" -->
 
 本课程开设自 2022 年，合并了过去工程制图基础、自动化专业导论、机器人设计与实践、机械设计基础 4 门课程。
-所以课程内容（自动化专业导论、工程制图、机器人设计与实践）分别由不同的老师先后负责讲授。
 
 ## 授课教师
+
+<!-- TOML-LECTURERS: part="intro" -->
+
+<!-- TOML-ITEM: id="lecturers-intro-1" -->
+
+自动化专业导论、工程制图、机器人设计与实践部分分别由不同的老师先后负责讲授。
+
+- 自动化专业导论：楼云江
+- 工程制图：袁晗、杨月
+- 机器人设计与实践：黄瑞宁、陈浩耀 / 熊昊、熊小刚
+- 实验课：葛亚明
 
 <!-- TOML-LECTURERS: part="items" -->
 - 楼云江
@@ -16,31 +26,10 @@
 - 熊小刚
 - 葛亚明
 
-## 关于考试
-<!-- TOML-SECTION: title="关于考试" -->
+## 课程内容
+<!-- TOML-SECTION: title="课程内容" -->
 
-<!-- TOML-ITEM: id="item-关于考试-1" -->
-
-2022 级自动化专业学生参与了这门课第一次考试，笔试内容主要来自课堂教学，例如电机驱动，电阻色环识别，Arduino 编程知识。 考试难度对于从未接触过机器人或单片机的同学来说并不是很友好，而且主要考的都是死记硬背的东西，因此在学生间的评价很差。
-
-> 文 / [Maxwell Jay](https://github.com/MaxwellJay256)
-
-<!-- TOML-ITEM: id="item-关于考试-2" -->
-
-22 年，这门课的考试主要是大背诵，包括色环电阻识别（阻值和误差的填空）；手绘整个 H 桥电机驱动电路；机械设计部分没考；而工程制图部分由于课时被压缩，考试仅出了很简单的填空题以及画图题，无需掌握复杂的画图技巧。
-
-> 文 / [psp_dada](https://github.com/pspdada)
-
-<!-- TOML-ITEM: id="item-关于考试-3" -->
-
-25 年，23 级的期末考试大背诵程度进一步加剧，全试卷只有一题计算自由度和计算沾边，剩下全是各种定义概念的大背诵，包括：工图某种视图的定义，机械原理中的定义，Arduino 编程，阿克曼驱动以及 H 桥驱动电路分析与设计，试卷部分考点很偏且答题量超大。试卷具体的大背诵内容参考仓库中的期末试卷回忆。
-
-> 文 / [Gaster](https://github.com/WDGaster703)
-
-## 课程简介
-<!-- TOML-SECTION: title="课程简介" -->
-
-<!-- TOML-ITEM: id="item-课程简介-1" author_type="list" -->
+<!-- TOML-ITEM: id="item-课程内容-1" -->
 
 ### 关于导论
 
@@ -61,6 +50,10 @@
 - 现代自动化初览（科普）
 - 自动化专业培养目标、课程体系、学术体系、发展前景
 
+> 文 / [Oliver Wu](https://github.com/OliverWu515)
+
+<!-- TOML-ITEM: id="item-课程内容-2" -->
+
 > 删减后的导论部分授课内容如下。23 级由于和《系统与控制》同时授课，因此 Oliver Wu 所说的对自动控制系统的思想、构成、实现方式的认识可以交给专业课完成。
 
 - 自动化的概念和发展简史（3 学时）
@@ -70,9 +63,9 @@
   - 自动控制系统的控制方式（前馈、反馈、串级、多回路）
 - 自动化专业的培养目标、课程体系、学术体系、发展前景（1 学时）
 
-> 文 / [Gaster](https://github.com/WDGaster703)，[Oliver Wu](https://github.com/OliverWu515)
+> 文 / [Gaster](https://github.com/WDGaster703)，2025-06
 
-<!-- TOML-ITEM: id="item-课程简介-2" -->
+<!-- TOML-ITEM: id="item-课程内容-3" -->
 
 ### 关于工程制图和机械设计原理
 
@@ -90,9 +83,9 @@
 - 平面连杆结构，有曲柄条件，压力角，死点位置
 - 齿轮机构及渐开线齿轮相关计算
 
-> 文 / [Gaster](https://github.com/WDGaster703)
+> 文 / [Gaster](https://github.com/WDGaster703)，2025-06
 
-<!-- TOML-ITEM: id="item-课程简介-3" -->
+<!-- TOML-ITEM: id="item-课程内容-4" -->
 
 ### 关于机器人设计与实践的理论课
 
@@ -111,14 +104,33 @@
 
 > 文 / [Oliver Wu](https://github.com/OliverWu515)
 
+## 关于考试
+<!-- TOML-SECTION: title="关于考试" -->
+
+<!-- TOML-ITEM: id="item-关于考试-1" -->
+
+2022 级自动化专业学生参与了这门课第一次考试，笔试内容主要来自课堂教学，例如电机驱动，电阻色环识别，Arduino 编程知识。 考试难度对于从未接触过机器人或单片机的同学来说并不是很友好，而且主要考的都是死记硬背的东西，因此在学生间的评价很差。
+
+> 文 / [Maxwell Jay](https://github.com/MaxwellJay256)
+
+<!-- TOML-ITEM: id="item-关于考试-2" -->
+
+22 年，这门课的考试主要是大背诵，包括色环电阻识别（阻值和误差的填空）；手绘整个 H 桥电机驱动电路；机械设计部分没考；而工程制图部分由于课时被压缩，考试仅出了很简单的填空题以及画图题，无需掌握复杂的画图技巧。
+
+> 文 / [psp_dada](https://github.com/pspdada)
+
+<!-- TOML-ITEM: id="item-关于考试-3" -->
+
+25 年，23 级的期末考试大背诵程度进一步加剧，全试卷只有一题计算自由度和计算沾边，剩下全是各种定义概念的大背诵，包括：工图某种视图的定义，机械原理中的定义，Arduino 编程，阿克曼驱动以及 H 桥驱动电路分析与设计，试卷部分考点很偏且答题量超大。试卷具体的大背诵内容参考仓库中的期末试卷回忆。
+
+> 文 / [Gaster](https://github.com/WDGaster703)，2025-06
+
 ## 关于实验
 <!-- TOML-SECTION: title="关于实验" -->
 
-<!-- TOML-ITEM: id="item-关于实验-1" author_type="list" -->
+<!-- TOML-ITEM: id="item-关于实验-1" -->
 
 > 以下内容仅代表 2022 级的情况。2022 级的自动化认识与实践被安排在大一上学期，并且是考试课。
-
-> 23 级（2025 春）并无大改动，但是改为了考查课，实验具体内容已补充如下。
 
 #### 前期
 
@@ -128,10 +140,17 @@
 
 实验的打分由老师或者助教完成，就是看实际的运行效果，要求并不非常严格。完成实验课上的附加题可获得额外加分。
 
+> 文 / [Maxwell Jay](https://github.com/MaxwellJay256)
+
+<!-- TOML-ITEM: id="item-关于实验-2" -->
+
+> 23 级（2025 春）并无大改动，但是改为了考查课，实验具体内容已补充如下。
+
 <details>
 <summary>实验内容和打分标准</summary>
 
 | 实验项目 | 分值说明 | 满分 |学时 |
+| --- | --- | --- | --- |
 | 实验 1：仪器设备使用 + 变压器整流电路 | 全波波形 2 分 | 2 | 2 |
 | 实验 2：电机驱动电路：互补信号产生、MOSFET 驱动、H 桥电路 | 电机只能一个方向转 3 分/如果一直没调通，接线给 3 分/ 7406、7407 波形输出调对 1 分 | 6 | 4 |
 | 实验 3：Arduino 基础实验：呼吸灯、舵机遥感控制、温湿度显示 | 每个实验 1 分 | 3 | 2 |
@@ -158,9 +177,9 @@
 - 报告 4：机器人小车巡线控制
   - 以设计流程框图的形式展现小车巡线设计思路，即如何寻找到跑道上的黑线；两个电机如何实现的同速控制；如何实现左、右转弯；调试中遇到的问题分析。
 
-> 文 / [Gaster](https://github.com/WDGaster703)，[Maxwell Jay](https://github.com/MaxwellJay256)
+> 文 / [Gaster](https://github.com/WDGaster703)，2025-06
 
-<!-- TOML-ITEM: id="item-关于实验-2" author_type="list" -->
+<!-- TOML-ITEM: id="item-关于实验-3" -->
 
 #### 后期
 
@@ -185,17 +204,17 @@
 - [Chenx Dust - AutoCar](https://github.com/chenxijun/AutoCar)
 - [psp_dada - AutoCar-AUTO1001](https://github.com/pspdada/AutoCar-AUTO1001)
 
-> 文 / [Maxwell Jay](https://github.com/MaxwellJay256)，[Gaster](https://github.com/WDGaster703)
+> 文 / [Maxwell Jay](https://github.com/MaxwellJay256)
 
-<!-- TOML-ITEM: id="item-关于实验-3" -->
+<!-- TOML-ITEM: id="item-关于实验-4" -->
 
 希望同学们认真完成实验，体会由物理系统——数学模型——物理实现的路径（如，针对物理系统的特性，设计 PID 控制律，再结合传感器将物理信号转换成电信号，利用单片机实现数字式的增量式 PID 控制算法），巩固 C 语言编程的知识。
 
 希望同学们在实验过程中养成良好的习惯，爱护实验器材，维护好实验室的环境。
 
-> 文 / [Maxwell Jay](https://github.com/MaxwellJay256)
+> 文 / [Oliver Wu](https://github.com/OliverWu515)
 
-<!-- TOML-ITEM: id="item-关于实验-4" -->
+<!-- TOML-ITEM: id="item-关于实验-5" -->
 
 虽然部分自动化的学生对实验部分怨声载道，但从无到有搭建出一个寻迹小车确实能很大程度地提高学生的动手能力，特别是对于高中没有什么动手实践机会的同学来说，一进入大学就有这么 **重 量 级** 的实验确实是积累实践经验、提升实践技能的机会（但 23 级把这门课放在了大二下学期，就不好说了）
 
@@ -203,7 +222,7 @@
 
 > 文 / [psp_dada](https://github.com/pspdada)
 
-<!-- TOML-ITEM: id="item-关于实验-5" -->
+<!-- TOML-ITEM: id="item-关于实验-6" -->
 
 25 年春，在 22 级的基础上，同样使用的控制板是 Arduino Mega 2560，使用 Arduino IDE 编写代码，将电机驱动由 L298N 换成了顺学长设计的 DRV7801 双驱电路板，同时各模块接口也集成到了 Arduino 拓展板上，只需自行焊接插件元器件，硬件上的难度大为降低。同时整车的机械结构由亚克力板换成双层金属板，车身更为牢固。但是重新要求机械臂需要自己设计并打印，使用参考模型的需要扣分。
 
@@ -213,4 +232,4 @@
 
 个人项目代码仓库参考：[Gaster - Harmony](https://github.com/WDGaster703/Harmony)
 
-> 文 / [Gaster](https://github.com/WDGaster703)
+> 文 / [Gaster](https://github.com/WDGaster703)，2025-06
